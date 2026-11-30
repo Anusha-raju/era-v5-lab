@@ -284,7 +284,7 @@ git commit, settings) and `summary.md`.
 |---|---|
 | `shapes.py` | expert shapes and tokens per expert per design (standard library only) |
 | `bench_expert_fp8.py` | the benchmark; `--preflight`, `--smoke-cpu`, `--accuracy-only` and `--merge` modes |
-| `colab_fp8_sweep.ipynb` | the L4 ablation against #1015's method on a Colab GPU; optionally the full sweep |
+| `colab_fp8_sweep.ipynb` | on a Colab GPU: the sweep over every scaling recipe the GPU supports (default), and the L4 ablation against #1015's method |
 | `results/2026-11-28-l4/` | L4 results: merged compiled runs, plus `eager/`, `smoke_cpu/` and `accuracy/` |
 | `results/2026-11-29-l4-ablation/` | L4 ablation: four variants of this script, #1015's script, `summary.md`, `preflight.json` |
 | `../../tests/test_lab5_precision.py` | CPU tests |
